@@ -115,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/manoj-cse6/100DaysLeetCodeChallenge/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/manoj-cse6/100DaysLeetCodeChallenge/tree/master/0006-zigzag-conversion) |
+| [0012-integer-to-roman](https://github.com/manoj-cse6/100DaysLeetCodeChallenge/tree/master/0012-integer-to-roman) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/manoj-cse6/100DaysLeetCodeChallenge/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0038-count-and-say](https://github.com/manoj-cse6/100DaysLeetCodeChallenge/tree/master/0038-count-and-say) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/manoj-cse6/100DaysLeetCodeChallenge/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -131,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/manoj-cse6/100DaysLeetCodeChallenge/tree/master/0012-integer-to-roman) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/manoj-cse6/100DaysLeetCodeChallenge/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [2747-count-zero-request-servers](https://github.com/manoj-cse6/100DaysLeetCodeChallenge/tree/master/2747-count-zero-request-servers) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/manoj-cse6/100DaysLeetCodeChallenge/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -203,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/manoj-cse6/100DaysLeetCodeChallenge/tree/master/0007-reverse-integer) |
+| [0012-integer-to-roman](https://github.com/manoj-cse6/100DaysLeetCodeChallenge/tree/master/0012-integer-to-roman) |
 | [0279-perfect-squares](https://github.com/manoj-cse6/100DaysLeetCodeChallenge/tree/master/0279-perfect-squares) |
 | [1352-product-of-the-last-k-numbers](https://github.com/manoj-cse6/100DaysLeetCodeChallenge/tree/master/1352-product-of-the-last-k-numbers) |
 | [3360-stone-removal-game](https://github.com/manoj-cse6/100DaysLeetCodeChallenge/tree/master/3360-stone-removal-game) |
