@@ -209,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/manoj-cse6/100DaysLeetCodeChallenge/tree/master/0007-reverse-integer) |
 | [0012-integer-to-roman](https://github.com/manoj-cse6/100DaysLeetCodeChallenge/tree/master/0012-integer-to-roman) |
 | [0279-perfect-squares](https://github.com/manoj-cse6/100DaysLeetCodeChallenge/tree/master/0279-perfect-squares) |
+| [1201-ugly-number-iii](https://github.com/manoj-cse6/100DaysLeetCodeChallenge/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/manoj-cse6/100DaysLeetCodeChallenge/tree/master/1352-product-of-the-last-k-numbers) |
 | [3360-stone-removal-game](https://github.com/manoj-cse6/100DaysLeetCodeChallenge/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/manoj-cse6/100DaysLeetCodeChallenge/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -296,6 +297,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/manoj-cse6/100DaysLeetCodeChallenge/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/manoj-cse6/100DaysLeetCodeChallenge/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Backtracking
 |  |
@@ -305,4 +307,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/manoj-cse6/100DaysLeetCodeChallenge/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+## Binary Search
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/manoj-cse6/100DaysLeetCodeChallenge/tree/master/1201-ugly-number-iii) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/manoj-cse6/100DaysLeetCodeChallenge/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/manoj-cse6/100DaysLeetCodeChallenge/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/manoj-cse6/100DaysLeetCodeChallenge/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/manoj-cse6/100DaysLeetCodeChallenge/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/manoj-cse6/100DaysLeetCodeChallenge/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
