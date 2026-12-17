@@ -23,51 +23,30 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 42 | 10 | 31 | 1 |
+| 1 | 0 | 1 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 10 days | 28 |
+| 1 days | 1 days | 1 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-09-08 | 1 |
-| 2026-09-09 | 3 |
-| 2026-09-10 | 1 |
-| 2026-09-11 | 2 |
-| 2026-09-12 | 1 |
-| 2026-09-16 | 4 |
-| 2026-09-17 | 1 |
-| 2026-09-18 | 1 |
-| 2026-09-21 | 1 |
-| 2026-09-22 | 1 |
-| 2026-09-24 | 1 |
-| 2026-09-25 | 1 |
-| 2026-09-28 | 1 |
-| 2026-10-03 | 1 |
+| 2026-12-17 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 27 | 64% |
-| Hash Table | 7 | 17% |
-| Math | 7 | 17% |
-| Sorting | 7 | 17% |
-| String | 7 | 17% |
-| Binary Search | 5 | 12% |
-| Greedy | 5 | 12% |
-| Prefix Sum | 5 | 12% |
-| Counting | 4 | 10% |
-| Two Pointers | 4 | 10% |
+| Array | 1 | 100% |
+| Enumeration | 1 | 100% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 37 |
+| [Array](Topics/array/) | 38 |
 | [Backtracking](Topics/backtracking/) | 1 |
 | [Binary Search](Topics/binary-search/) | 5 |
 | [Binary Tree](Topics/binary-tree/) | 0 |
@@ -82,7 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Database](Topics/database/) | 2 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 2 |
-| [Enumeration](Topics/enumeration/) | 2 |
+| [Enumeration](Topics/enumeration/) | 3 |
 | [Game Theory](Topics/game-theory/) | 3 |
 | [Graph](Topics/graph/) | 0 |
 | [Greedy](Topics/greedy/) | 7 |
@@ -102,7 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Sliding Window](Topics/sliding-window/) | 3 |
 | [Sorting](Topics/sorting/) | 8 |
 | [Stack](Topics/stack/) | 1 |
-| [String](Topics/string/) | 10 |
+| [String](Topics/string/) | 11 |
 | [Two Pointers](Topics/two-pointers/) | 4 |
 | [Union-Find](Topics/union-find/) | 1 |
 | [Zero-Sum Game](Topics/zero-sum-game/) | 1 |
