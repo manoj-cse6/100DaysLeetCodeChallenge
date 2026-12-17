@@ -2,9 +2,10 @@
   "version": 1,
   "topic": {
     "slug": "enumeration",
-    "name": "Enumeration"
+    "name": "Enumeration",
+    "tagId": "61066"
   },
-  "updatedAt": "2026-09-11T15:23:35.717Z",
+  "updatedAt": "2026-12-17T15:24:20.905Z",
   "problems": [
     {
       "frontendId": "3483",
@@ -43,6 +44,26 @@
           "path": "3720-lexicographically-smallest-permutation-greater-than-target/3720-lexicographically-smallest-permutation-greater-than-target.cpp",
           "sha": "9d990bc7a05840aaea24593b6fbd7f70390e40a0",
           "lastSyncedAt": "2026-09-06T04:00:47.718Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3872",
+      "title": "Longest Arithmetic Sequence After Changing At Most One Element",
+      "slug": "longest-arithmetic-sequence-after-changing-at-most-one-element",
+      "problemName": "3872-longest-arithmetic-sequence-after-changing-at-most-one-element",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/",
+      "folderPath": "3872-longest-arithmetic-sequence-after-changing-at-most-one-element/",
+      "readmePath": "3872-longest-arithmetic-sequence-after-changing-at-most-one-element/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3872-longest-arithmetic-sequence-after-changing-at-most-one-element.cpp",
+          "path": "3872-longest-arithmetic-sequence-after-changing-at-most-one-element/3872-longest-arithmetic-sequence-after-changing-at-most-one-element.cpp",
+          "sha": "d8cb28f267173992a55ec1ee123b1814aa1d6939",
+          "lastSyncedAt": "2026-12-17T15:24:20.905Z"
         }
       ]
     }
