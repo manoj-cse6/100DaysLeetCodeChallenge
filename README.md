@@ -23,24 +23,26 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 1 | 0 | 1 | 0 |
+| 2 | 1 | 1 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 1 days | 1 |
+| 2 days | 2 days | 2 |
 
 | Date | Problems |
 | --- | ---: |
 | 2026-12-17 | 1 |
+| 2026-12-18 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 1 | 100% |
-| Enumeration | 1 | 100% |
+| Array | 1 | 50% |
+| Database | 1 | 50% |
+| Enumeration | 1 | 50% |
 
 ## Topics
 
@@ -58,7 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Bucket Sort](Topics/bucket-sort/) | 1 |
 | [Counting](Topics/counting/) | 6 |
 | [Data Structures](Topics/data-structures/) | 0 |
-| [Database](Topics/database/) | 2 |
+| [Database](Topics/database/) | 3 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 2 |
 | [Enumeration](Topics/enumeration/) | 3 |
