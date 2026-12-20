@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T15:24:20.905Z",
+  "updatedAt": "2026-12-20T05:14:08.409Z",
   "problems": [
     {
       "frontendId": "4",
@@ -384,6 +384,26 @@
           "path": "2091-removing-minimum-and-maximum-from-array/2091-removing-minimum-and-maximum-from-array.cpp",
           "sha": "5667eb10f1181f6c41832972761cbae483c95d30",
           "lastSyncedAt": "2026-09-06T04:00:24.893Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2104",
+      "title": "Sum of Subarray Ranges",
+      "slug": "sum-of-subarray-ranges",
+      "problemName": "2104-sum-of-subarray-ranges",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-subarray-ranges/",
+      "folderPath": "2104-sum-of-subarray-ranges/",
+      "readmePath": "2104-sum-of-subarray-ranges/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2104-sum-of-subarray-ranges.cpp",
+          "path": "2104-sum-of-subarray-ranges/2104-sum-of-subarray-ranges.cpp",
+          "sha": "e1f0a1192575d873e1befbc379b0db669f4b9585",
+          "lastSyncedAt": "2026-12-20T05:14:08.409Z"
         }
       ]
     },
