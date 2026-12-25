@@ -23,7 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 4 | 2 | 2 | 0 |
+| 5 | 3 | 2 | 0 |
 
 ## Activity
 
@@ -36,18 +36,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 2026-12-17 | 1 |
 | 2026-12-18 | 1 |
 | 2026-12-20 | 1 |
-| 2026-12-25 | 1 |
+| 2026-12-25 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 2 | 50% |
-| Bit Manipulation | 1 | 25% |
-| Database | 1 | 25% |
-| Enumeration | 1 | 25% |
-| Monotonic Stack | 1 | 25% |
-| Stack | 1 | 25% |
+| Array | 2 | 40% |
+| Bit Manipulation | 2 | 40% |
+| Database | 1 | 20% |
+| Enumeration | 1 | 20% |
+| Monotonic Stack | 1 | 20% |
+| Stack | 1 | 20% |
 
 ## Topics
 
@@ -57,7 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Backtracking](Topics/backtracking/) | 1 |
 | [Binary Search](Topics/binary-search/) | 5 |
 | [Binary Tree](Topics/binary-tree/) | 0 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 4 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 5 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 2 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 2 |
