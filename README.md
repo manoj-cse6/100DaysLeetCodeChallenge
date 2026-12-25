@@ -23,29 +23,31 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 3 | 1 | 2 | 0 |
+| 4 | 2 | 2 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 2 days | 3 |
+| 1 days | 2 days | 4 |
 
 | Date | Problems |
 | --- | ---: |
 | 2026-12-17 | 1 |
 | 2026-12-18 | 1 |
 | 2026-12-20 | 1 |
+| 2026-12-25 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 2 | 67% |
-| Database | 1 | 33% |
-| Enumeration | 1 | 33% |
-| Monotonic Stack | 1 | 33% |
-| Stack | 1 | 33% |
+| Array | 2 | 50% |
+| Bit Manipulation | 1 | 25% |
+| Database | 1 | 25% |
+| Enumeration | 1 | 25% |
+| Monotonic Stack | 1 | 25% |
+| Stack | 1 | 25% |
 
 ## Topics
 
@@ -55,7 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Backtracking](Topics/backtracking/) | 1 |
 | [Binary Search](Topics/binary-search/) | 5 |
 | [Binary Tree](Topics/binary-tree/) | 0 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 3 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 4 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 2 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 2 |
