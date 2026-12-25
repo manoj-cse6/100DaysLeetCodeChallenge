@@ -5,8 +5,28 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-25T11:52:35.415Z",
+  "updatedAt": "2026-12-25T12:01:27.219Z",
   "problems": [
+    {
+      "frontendId": "476",
+      "title": "Number Complement",
+      "slug": "number-complement",
+      "problemName": "0476-number-complement",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-complement/",
+      "folderPath": "0476-number-complement/",
+      "readmePath": "0476-number-complement/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0476-number-complement.cpp",
+          "path": "0476-number-complement/0476-number-complement.cpp",
+          "sha": "e3edae85b52e885f1d3cb4f33c5637014c44b264",
+          "lastSyncedAt": "2026-12-25T12:01:27.219Z"
+        }
+      ]
+    },
     {
       "frontendId": "868",
       "title": "Binary Gap",
